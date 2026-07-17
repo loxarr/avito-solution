@@ -1,0 +1,10 @@
+pandas
+numpy
+beautifulsoup4
+nltk
+rank-bm25
+sentence-transformers
+faiss-cpu
+transformers
+torch
+pyarrow
